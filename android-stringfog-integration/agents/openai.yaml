@@ -1,0 +1,4 @@
+interface:
+  display_name: "Android StringFog 集成"
+  short_description: "为工程源码与外部 AAR 配置字符串加密并验证 Release 产物"
+  default_prompt: "Use $android-stringfog-integration to encrypt confirmed application-source and external AAR packages with StringFog."
