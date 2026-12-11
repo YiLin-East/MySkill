@@ -1,0 +1,4 @@
+interface:
+  display_name: "AdMob申诉文本归档"
+  short_description: "撰写并归档简洁的AdMob申诉文本到跨设备Git仓库"
+  default_prompt: "使用 $admob-appeal-text-vault 撰写并归档这份 AdMob 申诉文本。"
